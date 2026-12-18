@@ -1,0 +1,26 @@
+
+body {
+    background-color: #172b49;
+    font-family: Arial;
+    color: white;
+    text-align: center;
+    margin: 20px;
+    padding: 30px;
+    font-size: 17px;
+}
+
+img {
+    width: 180px;
+    margin: 20px;
+}
+
+h3 {
+    background-color: white;
+    color: #0071CE;
+    font-size: 30px;
+    text-align: center;
+    padding: 15px;
+    border-radius: 15px;
+    width: 400px;
+    margin: 20px auto 40px;
+}
